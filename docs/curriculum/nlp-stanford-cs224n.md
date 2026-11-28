@@ -5,7 +5,7 @@
 **Status:** Optional external course module; not a mandatory assignment  
 **Estimated effort:** 30–50 hours for a selective, foundations-first pass; full workload depends on mathematics and programming fluency  
 **Primary resource:** [Stanford CS224N — Natural Language Processing with Deep Learning](https://web.stanford.edu/class/cs224n/)  
-**Public lecture archive:** [Stanford CS224N YouTube playlist](https://www.youtube.com/playlist?list=PLoROM生)
+**Public lecture archive:** [Stanford Online](https://www.youtube.com/@stanfordonline) — find the CS224N playlist corresponding to the course year selected on Stanford's official page.
 
 > Course materials, lecture recordings, assignment availability and versions can change by academic year. Use the official course page as the source of truth, check the year attached to each resource, and do not assume that every current Stanford student resource is publicly accessible. This module is an external study guide, not Stanford enrollment or a certificate.
 
