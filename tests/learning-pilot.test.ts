@@ -39,7 +39,7 @@ test("pilot summary compares assisted learning with a baseline", () => {
 });
 
 test("empty or malformed cases do not create fake success", () => {
-  const result = summarizeLearningPilot([null as never, { id: "bad", baseline: [], assisted: [] } as LearningPilotCase]);
+  const result = summarizeLearningPilot([null as never, { id: "bad", baseline: [], assisted: [] } as unknown as LearningPilotCase]);
   assert.equal(result.caseCount, 1);
   assert.equal(result.baselineAccuracy, 0);
   assert.equal(result.assistedAccuracy, 0);
