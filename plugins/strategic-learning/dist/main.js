@@ -1,4 +1,5 @@
 import { INVESTOR_SOURCES } from "../reading-library/catalogue.js";
+import { MIT_OCW_PATHWAYS } from "../reading-library/mit-ocw-catalogue.js";
 import { SELF_MASTERY_BOOKS, SELF_MASTERY_PATHWAYS, SELF_MASTERY_STUDY_SEQUENCE, SELF_MASTERY_PRIORITY_SEQUENCE } from "../reading-library/self-mastery-catalogue.js";
 
 const DOMAINS = [
@@ -23,6 +24,27 @@ function el(tag, className, text) {
   return node;
 }
 
+
+
+function mitOcwLibraryView() {
+  const section=el("section","sl-investor-library sl-mit-library"); section.id="mit-ocw-learning-library";
+  section.append(el("p","sl-eyebrow","FREE OPEN COURSE MATERIALS · MIT"),el("h2","sl-library-title","MIT OpenCourseWare Learning Library"),el("p","sl-library-lede","Four applied pathways built around MIT OpenCourseWare resources. OCW materials are free to access; this is not MIT admission, enrolment, credit, a degree or a certificate."));
+  const summary=el("div","sl-library-summary");
+  [["4","learning pathways"],["6","stages per pathway"],["4","applied capstone projects"]].forEach(([n,label])=>{const stat=el("div","sl-stat");stat.append(el("strong","",n),el("span","",label));summary.append(stat);}); section.append(summary);
+  const grid=el("div","sl-library-grid");
+  MIT_OCW_PATHWAYS.forEach(pathway=>{
+    const card=el("article","sl-source-card sl-mit-card"); card.append(el("h3","sl-source-name",pathway.name),el("p","sl-source-notes",pathway.subtitle),el("p","sl-mit-goal",pathway.goal));
+    const stages=el("details","sl-mit-details");stages.append(el("summary","","Open six-stage curriculum"));const list=el("ol","sl-stages");pathway.stages.forEach(stage=>list.append(el("li","",stage)));stages.append(list);
+    card.append(stages,el("p","sl-mit-skills","Competencies: "+pathway.skills.join(" · ")));
+    const project=el("div","sl-mit-project");project.append(el("strong","","Applied capstone"),el("p","",pathway.project));card.append(project);
+    const links=el("div","sl-mit-resources");pathway.resources.forEach(resource=>{const item=el("div","sl-mit-resource");const a=el("a","sl-engine-link",resource.label);a.href=resource.url;a.target="_blank";a.rel="noopener noreferrer";item.append(a,el("p","sl-source-notes",resource.note));links.append(item);});card.append(links);
+    const promptText="Act as my MIT OpenCourseWare tutor for "+pathway.name+". Goal: "+pathway.goal+" Diagnose my prerequisites one question at a time. Build a staged plan using these six stages: "+pathway.stages.join("; ")+". Use the linked MIT OCW course materials as source material; never invent lecture references, assignments or course content. Teach concepts, work through examples, assign retrieval practice, and assess transfer. Capstone: "+pathway.project+" Require calculations and assumptions where relevant, distinguish facts from estimates, and correct errors explicitly. Do not claim MIT enrolment, credit or certification.";
+    const prompt=el("p","sl-library-prompt",promptText);const copy=el("button","sl-copy","Copy "+pathway.name+" study prompt");copy.type="button";copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(promptText);copy.textContent="Copied";}catch{copy.textContent="Select and copy the prompt";}});
+    card.append(prompt,copy);grid.append(card);
+  });
+  section.append(grid,el("p","sl-library-disclaimer","Course availability and materials vary by course. Some OCW courses are older and may have incomplete materials. MIT OpenCourseWare provides open educational resources, not formal admission, instructor feedback, academic credit, a degree or a certificate. Verify the syllabus, lectures, assignments and solutions on each course page."));
+  return section;
+}
 
 function investorLibraryView() {
   const section = el("section", "sl-investor-library");
@@ -315,7 +337,7 @@ export function activate(ctx) {
       const homebrewNote=el("p","sl-publish-note","Homebrewery is linked as an independent specialist tool. LearnHarness does not install, embed, host, sync with or automatically publish to it. Open it separately when a D&D / fantasy page layout is appropriate.");
       router.append(homebrewNote);
       publish.append(router);
-      root.append(intro,search,list,cross,reference,publish,investorLibraryView(),selfMasteryLibraryView());
+      root.append(intro,search,list,cross,reference,publish,mitOcwLibraryView(),investorLibraryView(),selfMasteryLibraryView());
       container.append(root);
       render();
       return () => { root.remove(); };
