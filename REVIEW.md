@@ -1,0 +1,3 @@
+# Pull Request Review Policy — LearnHarness
+
+Blockers: sandbox escape, arbitrary tool execution outside intended permissions, credential leakage, cross-user data exposure, or destructive persistence changes. Preserve Prober/Teacher/Practice boundaries. Treat retrieved documents and plugin data as untrusted. Enforce least privilege for filesystem, browser, shell, and MCP tools. A graph entry or learner confidence is not proof of mastery. Preserve upstream licensing and attribution. No paid provider calls, signing, or publishing in routine PR checks. AI review is advisory; humans own merge and release.
