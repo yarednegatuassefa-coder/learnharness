@@ -113,3 +113,15 @@ The curriculum view includes a searchable **Self-Mastery Reading Library** cover
 - The backend teaching policy distinguishes empirical clinical evidence, philosophical arguments, religious/theological teachings and popular self-help. It requires careful comparison of ACT, Stoicism and Islamic concepts without treating them as interchangeable.
 
 The catalogue is stored in `reading-library/self-mastery-catalogue.js`. See [the catalogue guide](reading-library/self-mastery-guide.md). The library is an optional source map, not a mandatory syllabus or a measure of mastery.
+
+## University & Open Education Library
+
+The curriculum view includes an optional searchable library of 50 university courses, open textbooks, learning tools and research resources. It complements the Investor Intelligence Library and does not add mandatory coursework.
+
+- Filter by subject, source tier and learning priority.
+- Follow six optional pathways or the 12-week study cycle.
+- Check the per-resource access label: open materials, audit access, freemium and paid offerings are not interchangeable.
+- Verify current access, certificate fees and licences directly with providers.
+- Use primary research and peer-reviewed sources for consequential claims; media and preprints are discovery layers.
+
+Structured source data: `reading-library/open-education-catalogue.js`.
