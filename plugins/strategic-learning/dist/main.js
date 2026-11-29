@@ -28,9 +28,9 @@ function el(tag, className, text) {
 
 function mitOcwLibraryView() {
   const section=el("section","sl-investor-library sl-mit-library"); section.id="mit-ocw-learning-library";
-  section.append(el("p","sl-eyebrow","FREE OPEN LEARNING RESOURCES · HARVARD · MIT · CISCO"),el("h2","sl-library-title","Open Learning Pathways Library"),el("p","sl-library-lede","Six structured pathways combining free university course materials, official certification roadmaps and practical learning resources. Resource access does not imply university enrolment or a professional certification."));
+  section.append(el("p","sl-eyebrow","OPEN LEARNING RESOURCES · MIT · HARVARD · CISCO · SOFTWARE ARCHITECTURE"),el("h2","sl-library-title","Open Learning Pathways Library"),el("p","sl-library-lede","Seven structured pathways combining university course materials, official certification roadmaps and practical system-design resources. Resource access does not imply university enrolment or a professional certification."));
   const summary=el("div","sl-library-summary");
-  [["6","learning pathways"],["6","stages per pathway"],["6","applied capstone projects"]].forEach(([n,label])=>{const stat=el("div","sl-stat");stat.append(el("strong","",n),el("span","",label));summary.append(stat);}); section.append(summary);
+  [["7","learning pathways"],["6","stages per pathway"],["7","applied capstone projects"]].forEach(([n,label])=>{const stat=el("div","sl-stat");stat.append(el("strong","",n),el("span","",label));summary.append(stat);}); section.append(summary);
   const grid=el("div","sl-library-grid");
   MIT_OCW_PATHWAYS.forEach(pathway=>{
     const card=el("article","sl-source-card sl-mit-card"); card.append(el("h3","sl-source-name",pathway.name),el("p","sl-source-notes",pathway.subtitle),el("p","sl-mit-goal",pathway.goal));
