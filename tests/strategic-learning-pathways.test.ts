@@ -5,7 +5,7 @@ import { MIT_OCW_PATHWAYS } from "../plugins/strategic-learning/reading-library/
 
 const pluginRoot = new URL("../plugins/strategic-learning/", import.meta.url);
 
-test("Strategic Learning Programme exposes six complete learning pathways", () => {
+test("Strategic Learning Programme exposes seven complete learning pathways", () => {
   assert.deepEqual(
     MIT_OCW_PATHWAYS.map(pathway => pathway.id),
     ["accounting", "finance", "project-management", "construction-management", "computer-science", "enterprise-networking", "software-architecture"],
