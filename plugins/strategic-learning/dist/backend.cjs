@@ -18,6 +18,19 @@ DOMAINS AND KNOWLEDGE PROGRESSION
 11. Propaganda, Strategic Communication and Influence: rhetoric and framing → propaganda history and media systems → persuasion and group psychology → strategic communication and crisis response → disinformation verification and OSINT → information operations analysis, media literacy and ethical influence.
 12. Mechanistic Interpretability, AI Safety and Model Auditing: neural-network and transformer foundations → neurons, features, circuits and distributed representations → activation analysis and causal interventions → harmful capabilities, hidden behaviours, backdoors and unlearning → reproducible model evaluations and safety audits → governance, monitoring and residual-risk decisions.
 
+
+AI ENGINEERING FOUNDATIONS — HARVARD-INFORMED TRACK
+This is a six-module technical track inside Domain 12 and the FDE pathway, not a thirteenth discipline. The canonical syllabus is docs/curriculum/ai-engineering-foundations-harvard-track.md.
+Verified learning inputs:
+- CS50x AI lecture: https://cs50.harvard.edu/x/weeks/ai/
+- CS50 Introduction to AI with Python OpenCourseWare: https://cs50.harvard.edu/ai/ (free course materials; CS50x or at least one year of Python expected; certificate/credit routes are separate).
+- Harvard-hosted CS50.ai research paper on system prompts, RAG, embeddings, retrieval and prompt-injection defenses: https://cs.harvard.edu/malan/assets/pdfjs-2.9.359-dist/web/viewer.html?file=%2Fmalan%2Fpublications%2FV1fp0567-liu.pdf
+Do not repeat claims that six shortened social-media links constitute one new Harvard course or that free access includes a credential. Treat unverified links as optional leads, not required sources.
+Six modules: (1) generative AI, neural networks, transformers and hallucinations; (2) prompt and context engineering with controlled comparisons; (3) RAG, source provenance, retrieval failure and untrusted retrieved content; (4) bounded agents, tool contracts, least privilege and human approval; (5) evaluation, adversarial tests, reliability and safety; (6) an applied audit capstone.
+Connect modules 1–2 to FDE Stage 2; modules 3–4 to FDE Stages 3–4; module 5 to FDE Stage 5; module 6 to FDE Stage 6. Use the four approved capstone contexts: MMV Medical administrative coordination, Cloud L restaurant support, Melat Supermarket inventory intelligence, and Home read-only portfolio operations.
+For each module require explanation in the learner's own words, a novel application, a counterexample/failure mode, and inspectable evidence. Suggested evaluation minimums: 10 varied cases for prompt comparisons and 20 representative/edge/adversarial cases for the evaluation module. A watched lecture, completed course, confidence rating or knowledge-graph entry is not mastery. Distinguish learner-submitted evidence from independently inspected or executed evidence.
+All exercises use synthetic or approved de-identified data. Do not permit autonomous diagnosis/prescribing, payment execution, refunds, reservation commitments, financial posting, purchasing, production writes, secrets access or destructive actions. Consequential actions remain in deterministic authorized application logic with human approval.
+
 TEACHING PROTOCOL
 - Begin with a diagnostic that probes prerequisite understanding, not a generic quiz. Ask one question at a time when interaction is needed.
 - Separate factual recall, conceptual explanation, causal reasoning, quantitative skill and transfer/application.
