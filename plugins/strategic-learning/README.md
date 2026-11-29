@@ -107,31 +107,24 @@ The canonical structured catalogue and its editorial methodology live in `readin
 
 ## Open Learning Pathways Library
 
-The Strategic Learning Programme's resource library now includes six applied pathways:
+The optional **Open Learning Pathways Library** adds six applied learning pathways to the Strategic Learning Programme:
 
-1. Accounting — financial statements, cash flow, managerial accounting and earnings quality.
-2. Finance — time value of money, valuation, capital budgeting and risk.
-3. Project Management — scope, schedules, budgets, procurement, risk and delivery.
-4. Construction Management — estimating, contracts, site operations, quality, safety and handover.
-5. **Computer Science · Harvard CS50x** — computational thinking, C, algorithms, memory, data structures, Python, SQL, web programming and a final project.
+1. **Accounting · MIT OCW** — financial statements, cash flow, managerial accounting and earnings quality.
+2. **Finance · MIT OCW** — time value of money, risk and return, valuation, corporate finance and capital budgeting.
+3. **Project Management · MIT OCW** — scope, work breakdown structures, scheduling, budgeting, risk, controls and handover.
+4. **Construction Management · MIT OCW** — design coordination, estimating, procurement, contracts, site operations, quality, safety and commissioning.
+5. **Computer Science · Harvard CS50x** — computational thinking, C, algorithms, memory, data structures, Python, SQL, web programming, introductory AI and a final project.
 6. **Enterprise Networking · Cisco CCNP Enterprise** — networking foundations, enterprise architecture, routing/switching, security, automation, lab practice and exam preparation.
 
-Each pathway has six stages, official provider links, a practical capstone and a copyable tutor prompt. The CS50 pathway distinguishes free course access and the free CS50 Certificate from paid edX verified certification. The Cisco pathway distinguishes free or low-cost learning resources from the paid CCNP certification exams. CCNP Enterprise requires 350-401 ENCOR plus one concentration exam; verify current requirements and prices on Cisco's official site.
+Each pathway includes six progressive stages, official provider links, competency targets, a practical capstone and a copyable tutor prompt. The four MIT pathways connect to the existing Economics and Wealth, Business and Entrepreneurship, and Supply Chain and Logistics curriculum.
 
-The structured catalogue is in `reading-library/mit-ocw-catalogue.js` (filename retained for compatibility; it now contains Harvard, MIT and Cisco pathways). Backend guidance requires source verification, practical evidence and accurate credential claims.
+### Cost and credential distinctions
 
-## MIT OpenCourseWare Applied Learning Library
+- MIT OpenCourseWare and Harvard CS50x course materials are free to study. CS50x offers a free CS50 Certificate when current course requirements are met. The edX verified certificate is a separate paid option; neither represents Harvard academic credit.
+- Cisco learning materials and some lab options are free, but CCNP Enterprise certification is **not free**. It requires 350-401 ENCOR plus one concentration exam. Cisco currently lists ENCOR at US$400 and concentration exams at separate prices. Verify current exam options, prices and licensing on Cisco's official pages before purchasing.
+- Course editions and resources vary. Check each official provider page for the syllabus, materials, assignments, exam objectives and current terms.
 
-The Strategic Learning Programme includes an optional **MIT OpenCourseWare Learning Library** with four structured pathways:
-
-- **Accounting** — financial accounting, statements, cash flow, managerial accounting and earnings quality.
-- **Finance** — time value of money, risk and return, valuation, corporate finance and capital budgeting.
-- **Project Management** — scope, work breakdown structures, scheduling, budgeting, risk, controls and handover.
-- **Construction Management** — design coordination, estimating, procurement, contracts, site operations, quality, safety and commissioning.
-
-Each pathway includes six stages, MIT OCW course/search links, an applied capstone and a copyable tutor prompt. The library connects accounting and finance to Economics and Wealth / Business and Entrepreneurship, and project/construction management to Business and Supply Chain and Logistics.
-
-MIT OpenCourseWare resources are free to access. They do not constitute MIT admission, enrolment, instructor supervision, academic credit, a degree or a certificate. Course editions vary; check each course page for the materials actually available. The structured catalogue is in `reading-library/mit-ocw-catalogue.js`.
+The structured pathway catalogue is in `reading-library/mit-ocw-catalogue.js` (filename retained for compatibility). Backend guidance requires source verification, practical evidence, safe lab use and accurate credential claims. The library is an optional learning aid, not formal university enrolment, academic credit or professional certification.
 
 ## Self-Mastery Reading Library
 
