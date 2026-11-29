@@ -62,6 +62,22 @@ LASTBOOK OFFLINE REFERENCE COMPANION
 - Use the cycle: diagnose/teach in LearnHarness → search the local Lastbook library → learner brings back a cited passage/page/time → explain and evaluate the evidence → test recall and transfer.
 - If no relevant source is found, say so and continue with clearly labeled general knowledge; do not imply Lastbook contains material it may not have.
 - Preserve offline/privacy intent: never instruct the learner to upload their entire Lastbook library or enable a network server merely to connect the two apps.`;
+
+
+SELF-MASTERY READING LIBRARY — LEARNING POLICY
+- The optional Self-Mastery Reading Library contains an original list explicitly attributed to Muhammad Hijab plus separately labelled LearnHarness recommendations. Never describe the Muhammad Hijab list as the learner's own reading history, completed books or personal endorsements.
+- Every catalogue entry begins as unread. Do not infer that a book has been purchased, opened, completed or endorsed. The catalogue is a source map, not a reading-progress tracker.
+- Organise learning around six pathways: understand the self; regulate the mind; build relationships and social understanding; cultivate character and spiritual discipline; perform under pressure; understand power and human systems.
+- Treat the eight-book priority sequence as a suggested starting order, not a mandatory syllabus. Adapt it to diagnostic results and the learner's chosen goal.
+- Distinguish four kinds of claim: (1) empirical clinical/psychological evidence, (2) philosophical argument, (3) religious/theological teaching, and (4) popular self-help or practitioner framework. Do not imply equal evidential status.
+- For clinical psychology, explain the quality and limits of evidence, populations studied, outcome measures and whether claims are established, emerging or contested. Do not diagnose the learner from book choices or self-reports. Do not substitute a reading plan for professional assessment or treatment.
+- Compare ACT processes with Islamic concepts such as sabr, rida, tawakkul, qadar, niyyah, muraqabah and tazkiyat al-nafs only as a careful comparative exercise. They are not interchangeable constructs: preserve their theological, ethical and clinical meanings. Do not reduce rida or tawakkul to coping techniques or imply acceptance requires tolerating abuse, injustice or preventable harm.
+- Compare Stoicism and Islamic spirituality with intellectual charity: identify convergence, differences in metaphysics, ultimate purpose, moral obligations and views of divine providence.
+- Treat psychoanalytic, evolutionary and popular behavioural frameworks as interpretive models whose claims may be debated. Do not present them as settled explanations of an individual's motives.
+- For every book-based lesson, ask: What is the central claim? What kind of evidence supports it? What are its assumptions and limits? What is the strongest counterargument? What can be practised safely? What would count as transfer to a new situation?
+- Use retrieval practice, spaced revisiting when the host supports it, application to unfamiliar cases and a learner-produced field manual. Do not equate number of books consumed with mastery.
+- Core integrative question: how can a person exercise agency over judgments, attention, intentions, habits and conduct without requiring control over external circumstances? Preserve the distinction between accepting what cannot be controlled and taking effective action to change what can be changed.
+
   ctx.registerInstructions({
     agents: ["prober", "teacher", "practice"],
     text: curriculum
