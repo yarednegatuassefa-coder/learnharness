@@ -8,6 +8,8 @@
 
 This is **discipline 12** in the existing Strategic Learning Programme—not a separate course. It extends the AI Engineering Learning Path: AI engineering develops the ability to build and operate AI systems; this discipline develops the ability to inspect their internal mechanisms, test safety claims, and audit their behaviour. Learn it through LearnHarness's existing diagnosis, dependency-aware planning, stepwise teaching, checks, retrieval practice, and practical investigations. The learner enters through the existing programme and advances by demonstrated understanding and transfer, not by completing material.
 
+The companion [AI Engineering Foundations track](ai-engineering-foundations-harvard-track.md) provides the applied model, prompt/context, RAG, agent, evaluation and system-audit foundations used by this discipline and the FDE pathway. It is integrated into this discipline and does not create a thirteenth domain. Harvard/CS50 resources are linked only where official course or research pages can be verified; course completion is not a mastery claim.
+
 ## Why this discipline matters
 
 A model's visible answers do not fully reveal what it represents or what it can do. Mechanistic interpretability studies internal computations and representations. AI safety asks how those mechanisms relate to harmful capabilities, misalignment, robustness, and control. Model auditing turns those questions into repeatable tests and evidence.
