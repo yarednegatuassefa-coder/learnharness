@@ -1,4 +1,5 @@
 import { INVESTOR_SOURCES } from "../reading-library/catalogue.js";
+import { SELF_MASTERY_BOOKS, SELF_MASTERY_PATHWAYS, SELF_MASTERY_STUDY_SEQUENCE, SELF_MASTERY_PRIORITY_SEQUENCE } from "../reading-library/self-mastery-catalogue.js";
 
 const DOMAINS = [
   { id: "political-science", name: "Political Science and Power", goal: "Understand how power is acquired, institutionalised, legitimised, contested and transferred.", stages: ["Political concepts, authority, sovereignty and the state", "Institutions, constitutions, regimes and legitimacy", "Political realism, interests, incentives and statecraft", "Elites, coalitions, bureaucracy and political economy", "Revolutions, coups, succession and state failure", "Comparative case studies and strategic analysis"], project: "Compare how two states preserve elite coalitions and state capacity under pressure." },
@@ -131,6 +132,60 @@ function investorLibraryView() {
   return section;
 }
 
+
+function selfMasteryLibraryView() {
+  const section=el("section","sl-investor-library");
+  section.id="self-mastery-reading-library";
+  section.append(
+    el("p","sl-eyebrow","OPTIONAL PSYCHOLOGY · PHILOSOPHY · SPIRITUALITY LIBRARY"),
+    el("h2","sl-library-title","Self-Mastery Reading Library"),
+    el("p","sl-library-lede","A structured catalogue on self-knowledge, psychological flexibility, emotional regulation, moral character, spiritual discipline and agency under uncertainty. These are recommendations and source-list entries—not a record of books the learner has completed.")
+  );
+  const provenance=el("p","sl-library-disclaimer","Attribution: the original collection was supplied as Muhammad Hijab’s reading list. It is not attributed to the learner. Additional titles are separately marked as LearnHarness recommendations. All books default to Unread; update personal reading status only through the learner’s own records.");
+  section.append(provenance);
+  const summary=el("div","sl-library-summary");
+  [[String(SELF_MASTERY_BOOKS.length),"catalogued titles"],[String(SELF_MASTERY_PRIORITY_SEQUENCE.length),"priority sequence"],["6","learning pathways"]].forEach(([n,label])=>{const stat=el("div","sl-stat");stat.append(el("strong","",n),el("span","",label));summary.append(stat);});
+  section.append(summary);
+  const pathways=el("div","sl-library-pathways");pathways.append(el("h3","","Six learning pathways"));
+  const pathwayGrid=el("div","sl-library-pathway-grid");
+  SELF_MASTERY_PATHWAYS.forEach(p=>{const card=el("article","sl-library-pathway");card.append(el("h4","",p.name),el("p","",p.focus),el("p","sl-library-pathway-tools",p.topics.join(" · ")));pathwayGrid.append(card);});
+  pathways.append(pathwayGrid);section.append(pathways);
+  const controls=el("div","sl-library-controls");
+  const search=el("input","sl-search");search.type="search";search.placeholder="Search title, author, topic or attribution…";search.setAttribute("aria-label","Search self-mastery books");
+  const category=el("select","sl-library-select");category.setAttribute("aria-label","Filter by topic");
+  [["All topics",""],...Array.from(new Set(SELF_MASTERY_BOOKS.map(b=>b.category))).sort().map(c=>[c,c])].forEach(([label,value])=>{const o=el("option","",label);o.value=value;category.append(o);});
+  const origin=el("select","sl-library-select");origin.setAttribute("aria-label","Filter by source attribution");
+  [["All sources",""],["Muhammad Hijab’s supplied list","Muhammad Hijab's supplied list"],["LearnHarness recommendations","LearnHarness recommendation"]].forEach(([label,value])=>{const o=el("option","",label);o.value=value;origin.append(o);});
+  controls.append(search,category,origin);section.append(controls);
+  const count=el("p","sl-library-count","");const list=el("div","sl-library-grid");
+  const render=()=>{
+    const q=search.value.trim().toLowerCase();
+    const rows=SELF_MASTERY_BOOKS.filter(b=>(!q||[b.title,b.author,b.category,b.origin].join(" ").toLowerCase().includes(q))&&(!category.value||b.category===category.value)&&(!origin.value||b.origin===origin.value));
+    count.textContent="Showing "+rows.length+" of "+SELF_MASTERY_BOOKS.length+" titles";
+    list.replaceChildren();
+    rows.forEach(b=>{
+      const card=el("article","sl-source-card");
+      const top=el("div","sl-source-top");top.append(el("span","sl-source-number",b.id.replace("sm-","")),el("h3","sl-source-name",b.title));
+      const tags=el("div","sl-source-tags");const priorityRank=SELF_MASTERY_PRIORITY_SEQUENCE.indexOf(b.title);
+      tags.append(el("span","sl-source-tag",b.category),el("span","sl-source-tag",priorityRank>=0?"Start #"+(priorityRank+1):b.priority),el("span","sl-source-tag",b.origin==="Muhammad Hijab's supplied list"?"Muhammad Hijab list":"LearnHarness addition"),el("span","sl-source-tag","Unread"));
+      card.append(top,el("p","sl-source-notes",b.author),tags,el("p","sl-source-notes",b.note));list.append(card);
+    });
+    if(!rows.length)list.append(el("p","sl-empty","No books match these filters."));
+  };
+  [search,category,origin].forEach(c=>c.addEventListener(c===search?"input":"change",render));
+  section.append(count,list);
+  const sequence=el("details","sl-library-sequence");sequence.open=true;sequence.append(el("summary","","Recommended 12-week study sequence"));
+  const weeks=el("div","sl-library-week-list");
+  SELF_MASTERY_STUDY_SEQUENCE.forEach(w=>{const row=el("div","sl-library-week");const detail=el("div","");detail.append(el("strong","",w.week+" · "+w.focus),el("p","", "Core reading: "+w.books.join("; ")));row.append(detail,el("p","sl-library-output","Output: "+w.output));weeks.append(row);});
+  sequence.append(weeks);section.append(sequence);
+  const prompt=el("p","sl-library-prompt","Diagnose my current understanding of self-mastery: psychological flexibility, emotional regulation, cognitive bias, attachment, moral character, Islamic spiritual psychology, Stoicism and human behaviour. Use the Self-Mastery Reading Library as an optional source map. Do not assume I have read any listed book. Begin with a diagnostic, identify prerequisites and build an adaptive path. Distinguish empirical clinical evidence, philosophical arguments, religious teachings and popular self-help. For each concept ask me to explain it, apply it to an unfamiliar case, identify limitations and retrieve it later. Compare ACT acceptance with sabr, rida, tawakkul and qadar carefully without treating them as interchangeable. End with a practical self-mastery field manual grounded in evidence, values and deliberate action.");
+  const copy=el("button","sl-copy","Copy self-mastery learning prompt");copy.type="button";copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(prompt.textContent);copy.textContent="Copied";}catch{copy.textContent="Select and copy the prompt";}});
+  section.append(prompt,copy);
+  const note=el("p","sl-library-disclaimer","Evidence standard: clinical interventions and scientific claims must be evaluated against research quality and current evidence. Classical religious works, philosophical texts and popular frameworks are valuable but are not clinical trials. Treat claims from The Chimp Paradox, The Sedona Method, The Five Love Languages and similar popular frameworks according to their actual evidence base, not their popularity.");
+  section.append(note);
+  return section;
+}
+
 export function activate(ctx) {
   ctx.registerView({
     id: "curriculum",
@@ -260,7 +315,7 @@ export function activate(ctx) {
       const homebrewNote=el("p","sl-publish-note","Homebrewery is linked as an independent specialist tool. LearnHarness does not install, embed, host, sync with or automatically publish to it. Open it separately when a D&D / fantasy page layout is appropriate.");
       router.append(homebrewNote);
       publish.append(router);
-      root.append(intro,search,list,cross,reference,publish,investorLibraryView());
+      root.append(intro,search,list,cross,reference,publish,investorLibraryView(),selfMasteryLibraryView());
       container.append(root);
       render();
       return () => { root.remove(); };
