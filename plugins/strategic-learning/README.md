@@ -101,6 +101,21 @@ The optional **Investor Intelligence Library** is part of the Strategic Learning
 The canonical structured catalogue and its editorial methodology live in `reading-library/`. See [the library guide](reading-library/README.md). No external data is fetched automatically, no account is required, and no source content is redistributed by the plugin.
 
 
+
+
+## MIT OpenCourseWare Applied Learning Library
+
+The Strategic Learning Programme includes an optional **MIT OpenCourseWare Learning Library** with four structured pathways:
+
+- **Accounting** — financial accounting, statements, cash flow, managerial accounting and earnings quality.
+- **Finance** — time value of money, risk and return, valuation, corporate finance and capital budgeting.
+- **Project Management** — scope, work breakdown structures, scheduling, budgeting, risk, controls and handover.
+- **Construction Management** — design coordination, estimating, procurement, contracts, site operations, quality, safety and commissioning.
+
+Each pathway includes six stages, MIT OCW course/search links, an applied capstone and a copyable tutor prompt. The library connects accounting and finance to Economics and Wealth / Business and Entrepreneurship, and project/construction management to Business and Supply Chain and Logistics.
+
+MIT OpenCourseWare resources are free to access. They do not constitute MIT admission, enrolment, instructor supervision, academic credit, a degree or a certificate. Course editions vary; check each course page for the materials actually available. The structured catalogue is in `reading-library/mit-ocw-catalogue.js`.
+
 ## Self-Mastery Reading Library
 
 The curriculum view includes a searchable **Self-Mastery Reading Library** covering psychology, emotional regulation, cognition, relationships, Islamic spirituality and moral psychology, Stoicism, stillness, performance, existential psychology, neuroscience, behavioural science and human systems.
