@@ -122,6 +122,42 @@ export function activate(ctx) {
         });
       }
       ctx.call("fde-progress:get").then(renderFdeProgress).catch(error=>{fdeProgress.textContent="Progress storage unavailable: "+String(error?.message||error);});
+      const aiSection=el("section","sl-fde");
+      aiSection.append(
+        el("h2","","AI Engineering Foundations · Harvard-informed track"),
+        el("p","sl-fde-lede","A six-module technical foundation embedded in Domain 12 and the FDE pathway—not a thirteenth discipline. Learn how models work, then design, test and govern useful systems.")
+      );
+      const aiNotice=el("p","sl-fde-note","The social post's shortened links do not establish one newly released Harvard course. This track uses verifiable Harvard/CS50 resources; free course access does not imply a free certificate or academic credit.");
+      aiSection.append(aiNotice);
+      const aiResources=el("div","sl-fde-grid");
+      const resources=[
+        ["CS50x · Artificial Intelligence lecture","Generative AI, prompt engineering, system/user prompts, machine learning, neural networks, transformers and hallucinations.","https://cs50.harvard.edu/x/weeks/ai/"],
+        ["CS50 · Introduction to AI with Python","Seven-week OpenCourseWare course with practical projects. Prerequisite: CS50x or at least one year of Python.","https://cs50.harvard.edu/ai/"],
+        ["Teaching CS50 with AI · Harvard research paper","Technical case study covering system prompts, RAG, embeddings, retrieval and prompt-injection defenses.","https://cs.harvard.edu/malan/assets/pdfjs-2.9.359-dist/web/viewer.html?file=%2Fmalan%2Fpublications%2FV1fp0567-liu.pdf"]
+      ];
+      resources.forEach(([name,description,url])=>{
+        const card=el("article","sl-fde-card");
+        card.append(el("h3","",name),el("p","",description));
+        const link=el("a","sl-engine-link","Open official resource");
+        link.href=url; link.target="_blank"; link.rel="noopener noreferrer";
+        card.append(link); aiResources.append(card);
+      });
+      aiSection.append(aiResources);
+      const aiModules=el("ol","sl-fde-assessment");
+      [
+        "Model fundamentals — explain tokens, embeddings, transformers, model limits and hallucinations; produce a concept map.",
+        "Prompt and context engineering — compare prompt versions on at least ten varied cases; report measured outcomes.",
+        "RAG — design source ingestion, chunking, retrieval and grounded answers; test missing and malicious source content.",
+        "Agents and tools — specify or build a read-only agent with bounded tools, validated schemas, audit trail and approval boundary.",
+        "Evaluation and safety — create at least twenty normal, edge, unknown-answer, injection and unauthorized-request tests.",
+        "Applied audit — produce a capstone dossier and decide whether to deploy, restrict, revise or reject the system."
+      ].forEach(item=>aiModules.append(el("li","",item)));
+      aiSection.append(el("h3","","Six-module progression"),aiModules);
+      const aiPrompt=el("p","sl-fde-prompt","Start the AI Engineering Foundations track. Diagnose my understanding one question at a time. Follow the six modules in docs/curriculum/ai-engineering-foundations-harvard-track.md. For each module require an explanation in my own words, a new application, a counterexample or failure mode, and inspectable evidence. Connect modules 1–2 to FDE Stage 2, modules 3–4 to FDE Stages 3–4, module 5 to FDE Stage 5, and module 6 to FDE Stage 6. Do not treat watching a lecture, completing a course, confidence or a knowledge-graph entry as mastery. Use synthetic or approved de-identified data and keep consequential actions behind deterministic controls and human approval.");
+      const aiCopy=el("button","sl-copy","Copy AI foundations study prompt");
+      aiCopy.type="button";
+      aiCopy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(aiPrompt.textContent);aiCopy.textContent="Copied";}catch{aiCopy.textContent="Select and copy the prompt";}},{signal});
+      aiSection.append(aiPrompt,aiCopy);
       const cross=el("section","sl-cross");
       cross.append(el("h2","","Interdisciplinary connections"),el("p","","Geopolitics + economics + logistics: strategic dependencies and trade. Psychology + philosophy + influence: belief, reasoning and persuasion. Healthcare data + business: quality, productivity and operating decisions. History + politics: institutions, legitimacy and succession. Screenwriting + cinematography + psychology: character, image and audience response. Mechanistic interpretability + AI safety + governance: internal evidence, behavioural tests and accountable deployment."));
       const reference=el("section","sl-reference");
@@ -202,7 +238,7 @@ export function activate(ctx) {
       const homebrewNote=el("p","sl-publish-note","Homebrewery is linked as an independent specialist tool. LearnHarness does not install, embed, host, sync with or automatically publish to it. Open it separately when a D&D / fantasy page layout is appropriate.");
       router.append(homebrewNote);
       publish.append(router);
-      root.append(intro,search,list,fdeSection,cross,reference,publish);
+      root.append(intro,search,list,fdeSection,aiSection,cross,reference,publish);
       container.append(root);
       render();
       return () => { root.remove(); };
