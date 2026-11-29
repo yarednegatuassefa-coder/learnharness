@@ -166,7 +166,8 @@ function selfMasteryLibraryView() {
     rows.forEach(b=>{
       const card=el("article","sl-source-card");
       const top=el("div","sl-source-top");top.append(el("span","sl-source-number",b.id.replace("sm-","")),el("h3","sl-source-name",b.title));
-      const tags=el("div","sl-source-tags");tags.append(el("span","sl-source-tag",b.category),el("span","sl-source-tag",b.priority),el("span","sl-source-tag",b.origin==="Muhammad Hijab's supplied list"?"Muhammad Hijab list":"LearnHarness addition"),el("span","sl-source-tag","Unread"));
+      const tags=el("div","sl-source-tags");const priorityRank=SELF_MASTERY_PRIORITY_SEQUENCE.indexOf(b.title);
+      tags.append(el("span","sl-source-tag",b.category),el("span","sl-source-tag",priorityRank>=0?"Start #"+(priorityRank+1):b.priority),el("span","sl-source-tag",b.origin==="Muhammad Hijab's supplied list"?"Muhammad Hijab list":"LearnHarness addition"),el("span","sl-source-tag","Unread"));
       card.append(top,el("p","sl-source-notes",b.author),tags,el("p","sl-source-notes",b.note));list.append(card);
     });
     if(!rows.length)list.append(el("p","sl-empty","No books match these filters."));
