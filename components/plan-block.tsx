@@ -147,6 +147,9 @@ function probeMeasure(el: SVGTextElement, box: HTMLDivElement): LabelMeasure {
 			if (w === undefined) {
 				el.textContent = text;
 				w = el.getComputedTextLength();
+				// Monospace fonts can fall back to platform CJK glyphs; reserve
+				// width for Hangul fallback metrics to prevent label overflow.
+				if (HANGUL.test(text)) w *= 1.15;
 				widths.set(text, w);
 			}
 			return w;
