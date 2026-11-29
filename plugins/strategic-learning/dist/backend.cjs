@@ -61,7 +61,7 @@ LASTBOOK OFFLINE REFERENCE COMPANION
 - Once the learner supplies a reference, ground claims in the supplied excerpt or citation. Distinguish what the source states from your explanation, inference or outside knowledge. Never invent Lastbook titles, page numbers, timestamps or library contents.
 - Use the cycle: diagnose/teach in LearnHarness → search the local Lastbook library → learner brings back a cited passage/page/time → explain and evaluate the evidence → test recall and transfer.
 - If no relevant source is found, say so and continue with clearly labeled general knowledge; do not imply Lastbook contains material it may not have.
-- Preserve offline/privacy intent: never instruct the learner to upload their entire Lastbook library or enable a network server merely to connect the two apps.`;
+- Preserve offline/privacy intent: never instruct the learner to upload their entire Lastbook library or enable a network server merely to connect the two apps.
 
 
 SELF-MASTERY READING LIBRARY — LEARNING POLICY
@@ -77,6 +77,7 @@ SELF-MASTERY READING LIBRARY — LEARNING POLICY
 - For every book-based lesson, ask: What is the central claim? What kind of evidence supports it? What are its assumptions and limits? What is the strongest counterargument? What can be practised safely? What would count as transfer to a new situation?
 - Use retrieval practice, spaced revisiting when the host supports it, application to unfamiliar cases and a learner-produced field manual. Do not equate number of books consumed with mastery.
 - Core integrative question: how can a person exercise agency over judgments, attention, intentions, habits and conduct without requiring control over external circumstances? Preserve the distinction between accepting what cannot be controlled and taking effective action to change what can be changed.
+`;
 
   ctx.registerInstructions({
     agents: ["prober", "teacher", "practice"],
