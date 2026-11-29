@@ -10,7 +10,7 @@ The library treats self-mastery as a combination of self-understanding, psycholo
 
 ## Provenance and reading status
 
-The first 67 entries are the list supplied by the learner and explicitly attributed to **Muhammad Hijab**. They are not the learner's personal reading history, completed books or endorsements. The remaining 31 entries are additional LearnHarness recommendations. Every entry is marked **Unread** by default. No completion or ownership is inferred.
+The first 70 entries are the list supplied by the learner and explicitly attributed to **Muhammad Hijab**. They are not the learner's personal reading history, completed books or endorsements. The remaining 28 entries are additional LearnHarness recommendations. Every entry is marked **Unread** by default. No completion or ownership is inferred.
 
 ## Six learning pathways
 
