@@ -103,6 +103,23 @@ The canonical structured catalogue and its editorial methodology live in `readin
 
 
 
+
+
+## Open Learning Pathways Library
+
+The Strategic Learning Programme's resource library now includes six applied pathways:
+
+1. Accounting — financial statements, cash flow, managerial accounting and earnings quality.
+2. Finance — time value of money, valuation, capital budgeting and risk.
+3. Project Management — scope, schedules, budgets, procurement, risk and delivery.
+4. Construction Management — estimating, contracts, site operations, quality, safety and handover.
+5. **Computer Science · Harvard CS50x** — computational thinking, C, algorithms, memory, data structures, Python, SQL, web programming and a final project.
+6. **Enterprise Networking · Cisco CCNP Enterprise** — networking foundations, enterprise architecture, routing/switching, security, automation, lab practice and exam preparation.
+
+Each pathway has six stages, official provider links, a practical capstone and a copyable tutor prompt. The CS50 pathway distinguishes free course access and the free CS50 Certificate from paid edX verified certification. The Cisco pathway distinguishes free or low-cost learning resources from the paid CCNP certification exams. CCNP Enterprise requires 350-401 ENCOR plus one concentration exam; verify current requirements and prices on Cisco's official site.
+
+The structured catalogue is in `reading-library/mit-ocw-catalogue.js` (filename retained for compatibility; it now contains Harvard, MIT and Cisco pathways). Backend guidance requires source verification, practical evidence and accurate credential claims.
+
 ## MIT OpenCourseWare Applied Learning Library
 
 The Strategic Learning Programme includes an optional **MIT OpenCourseWare Learning Library** with four structured pathways:
