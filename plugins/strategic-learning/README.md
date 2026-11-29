@@ -107,7 +107,7 @@ The canonical structured catalogue and its editorial methodology live in `readin
 
 ## Open Learning Pathways Library
 
-The optional **Open Learning Pathways Library** adds six applied learning pathways to the Strategic Learning Programme:
+The optional **Open Learning Pathways Library** adds seven applied learning pathways to the Strategic Learning Programme:
 
 1. **Accounting · MIT OCW** — financial statements, cash flow, managerial accounting and earnings quality.
 2. **Finance · MIT OCW** — time value of money, risk and return, valuation, corporate finance and capital budgeting.
@@ -115,8 +115,9 @@ The optional **Open Learning Pathways Library** adds six applied learning pathwa
 4. **Construction Management · MIT OCW** — design coordination, estimating, procurement, contracts, site operations, quality, safety and commissioning.
 5. **Computer Science · Harvard CS50x** — computational thinking, C, algorithms, memory, data structures, Python, SQL, web programming, introductory AI and a final project.
 6. **Enterprise Networking · Cisco CCNP Enterprise** — networking foundations, enterprise architecture, routing/switching, security, automation, lab practice and exam preparation.
+7. **Software Architecture and System Design** — ten architecture concepts, trade-off analysis, distributed systems, data patterns and practical design decisions.
 
-Each pathway includes six progressive stages, official provider links, competency targets, a practical capstone and a copyable tutor prompt. The four MIT pathways connect to the existing Economics and Wealth, Business and Entrepreneurship, and Supply Chain and Logistics curriculum.
+Each pathway includes six progressive stages, curated resources, competency targets, a practical capstone and a copyable tutor prompt. The Software Architecture pathway includes the ten concepts and five bonus reference collections from the submitted resource list. The four MIT pathways connect to the existing Economics and Wealth, Business and Entrepreneurship, and Supply Chain and Logistics curriculum.
 
 ### Cost and credential distinctions
 
@@ -138,3 +139,11 @@ The curriculum view includes a searchable **Self-Mastery Reading Library** cover
 - The backend teaching policy distinguishes empirical clinical evidence, philosophical arguments, religious/theological teachings and popular self-help. It requires careful comparison of ACT, Stoicism and Islamic concepts without treating them as interchangeable.
 
 The catalogue is stored in `reading-library/self-mastery-catalogue.js`. See [the catalogue guide](reading-library/self-mastery-guide.md). The library is an optional source map, not a mandatory syllabus or a measure of mastery.
+
+
+### Software Architecture pathway — how to study it
+
+The pathway covers monolith, modular monolith, microservices, event-driven, serverless, layered, hexagonal, Clean Architecture, CQRS and event sourcing. These are not ten competing choices at the same level: some describe deployment/application structure, some define dependency boundaries, and others describe integration or data-management patterns. Learn the requirements and trade-offs before selecting a pattern.
+
+The curated references include the System Design Primer, Azure Architecture Center, AWS Builders’ Library, Martin Fowler's architecture essays and MIT's distributed-systems course materials, alongside the original pattern references. Use them as source maps; verify current editions and provider terms. The pathway's capstone compares architecture options for a small retail management platform and an ordering/payment/tracking platform. A modular monolith is a valid default when it satisfies the requirements; microservices, CQRS, event sourcing and serverless are introduced only when their benefits justify their operational and consistency costs.
+
