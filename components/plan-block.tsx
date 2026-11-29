@@ -147,6 +147,11 @@ function probeMeasure(el: SVGTextElement, box: HTMLDivElement): LabelMeasure {
 			if (w === undefined) {
 				el.textContent = text;
 				w = el.getComputedTextLength();
+				// Monospace fonts often lack Hangul glyphs and fall back to a
+				// platform CJK font. Chromium's hidden SVG probe can under-report
+				// that fallback's painted width on macOS; reserve a small safety
+				// margin so the visible label cannot spill outside its node.
+				if (HANGUL.test(text)) w *= 1.15;
 				widths.set(text, w);
 			}
 			return w;
