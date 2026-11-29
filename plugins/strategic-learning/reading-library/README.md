@@ -84,7 +84,6 @@ Entry 50 (“Our Finite World”) was supplied without a complete URL. It is int
 
 Educational research only. This catalogue does not provide personalised financial advice, verify the accuracy of every external source, or recommend any security, fund, asset allocation or transaction. Investment decisions involve risk, including loss of capital.
 
-
 ## University & Open Education Library
 
 The optional **University & Open Education Library** adds 50 curated entries spanning university courseware, open textbooks, learning platforms, mathematics and science tools, philosophy, research archives, computer science and AI.
