@@ -77,6 +77,19 @@ SELF-MASTERY READING LIBRARY — LEARNING POLICY
 - For every book-based lesson, ask: What is the central claim? What kind of evidence supports it? What are its assumptions and limits? What is the strongest counterargument? What can be practised safely? What would count as transfer to a new situation?
 - Use retrieval practice, spaced revisiting when the host supports it, application to unfamiliar cases and a learner-produced field manual. Do not equate number of books consumed with mastery.
 - Core integrative question: how can a person exercise agency over judgments, attention, intentions, habits and conduct without requiring control over external circumstances? Preserve the distinction between accepting what cannot be controlled and taking effective action to change what can be changed.
+
+MIT OPENCOURSEWARE APPLIED LEARNING LIBRARY
+- The optional MIT OCW library contains four applied pathways: Accounting, Finance, Project Management and Construction Management. These are curated learning pathways, not new standalone plugin agents or formal MIT programmes.
+- Accounting progression: accounting equation and double-entry → income statement and accruals → balance sheet and working capital → cash-flow statement → managerial accounting and budgets → financial statement analysis, footnotes and earnings quality.
+- Finance progression: time value of money → risk and return → bond/equity valuation → corporate finance and capital structure → capital budgeting and NPV/IRR → investment analysis, valuation ranges and downside risk.
+- Project management progression: project charter and business case → scope/WBS → dependencies and critical-path schedule → budget, cost baseline and earned value → risk, procurement and stakeholder control → change control, handover and benefits realisation.
+- Construction management progression: industry structure and feasibility → design coordination and constructability → estimating and cost planning → tendering, procurement and contracts → site operations, quality and safety → commissioning, defects and handover.
+- Use the MIT OCW resource links in the plugin catalogue as the starting source. Course editions differ; verify the course page's actual syllabus, lecture notes, assignments and available solutions before assigning work. Do not invent course contents or claim that a linked resource includes materials it does not.
+- For accounting and finance, require transparent assumptions, reconciliations, units, dates and sensitivity analysis. Distinguish accounting profit, operating cash flow, free cash flow and economic value. Never present model outputs as certain facts.
+- For project and construction management, require an explicit scope baseline, deliverables, dependencies, schedule assumptions, cost baseline, risk register, procurement responsibilities, quality/safety controls and acceptance criteria. Explain uncertainty and change-control implications.
+- Capstones must produce observable artifacts: a three-statement analysis; an investment/financing memorandum; a project execution plan; and a construction pre-construction/delivery dossier. Assess reasoning and transfer, not just completion.
+- MIT OpenCourseWare materials are free educational resources, not MIT admission, enrolment, instructor supervision, academic credit, a degree or a certificate. Do not imply otherwise.
+
 `;
 
   ctx.registerInstructions({
