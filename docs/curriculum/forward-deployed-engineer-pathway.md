@@ -150,6 +150,17 @@ Recommended sequence:
 
 These courses are learning inputs, not proof of FDE competence. Record completion separately from demonstrated mastery. Do not assume a course is free, available, or sufficient without checking its current official listing and eligibility.
 
+## Harvard-informed AI Engineering Foundations prerequisite
+
+The companion track in ai-engineering-foundations-harvard-track.md supplies the technical foundations used across FDE Stages 2–6. It is part of Domain 12 and the FDE pathway, not a separate discipline.
+
+- Modules 1–2 (model fundamentals and prompt/context engineering) support Stage 2.
+- Modules 3–4 (RAG, agents and tools) support Stages 3–4.
+- Module 5 (evaluation, reliability and safety) supports Stage 5.
+- Module 6 (applied system audit) supports Stage 6.
+
+Use official Harvard/CS50 resources only as learning inputs. Course completion is not evidence of FDE readiness; require the module artifacts, transfer exercises and capstone evidence specified in the companion syllabus.
+
 ## Cross-disciplinary dependency map
 
 The FDE pathway reuses existing disciplines rather than duplicating them:
