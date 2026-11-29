@@ -24,6 +24,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Prepare plugin SDKs and install plugin dependencies
+        run: npm run plugins:setup
       - name: Unit and integration tests
         run: npm test
       - name: Type check
