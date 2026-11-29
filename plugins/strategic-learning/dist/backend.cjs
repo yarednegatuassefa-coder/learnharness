@@ -102,6 +102,23 @@ HARVARD CS50x AND CISCO CCNP ENTERPRISE LEARNING PATHWAYS
 - Practical networking capstone must include topology, IP plan, configuration artefacts, test results, security baseline, troubleshooting runbook and reproducible lab setup. Use simulation or properly licensed virtual labs; do not target real networks without authorization.
 - Distinguish course completion, free provider-issued course certificate, paid verified certificate and professional certification. They are not interchangeable.
 
+
+
+SOFTWARE ARCHITECTURE AND SYSTEM DESIGN LEARNING PATHWAY
+- The optional Software Architecture pathway covers ten concepts across different levels; do not present them as ten mutually exclusive choices. Distinguish application structures (monolith, modular monolith, microservices, layered), design/dependency principles (hexagonal and Clean Architecture), integration/compute styles (event-driven and serverless), and data patterns (CQRS and event sourcing).
+- Teach the monolith as a legitimate architecture, not an anti-pattern. Prefer a well-factored monolith or modular monolith when one team, one deployment boundary and moderate scale meet the requirements. Decompose only when independently deployable business capabilities, team ownership, scaling or fault isolation justify the added network, observability, security, data-consistency and operational burden.
+- Teach modular monolith as a deliberate structure: explicit domain modules, controlled interfaces, ownership of data, dependency direction and tests that prevent boundary erosion. Do not equate folders with real module boundaries.
+- Teach microservices as a distributed-systems commitment. Require a defensible service boundary, independent deployment need, clear data ownership, API/event contracts, failure isolation, tracing, deployment automation and on-call capability. Discuss distributed transactions, eventual consistency, retries, idempotency, timeouts and partial failure.
+- Explain that layered architecture separates concerns; hexagonal architecture isolates domain logic through ports and adapters; Clean Architecture emphasizes inward dependency direction. They can be combined. Avoid dogmatic folder structures and unnecessary abstractions; show where dependency inversion materially improves testability or replaceability.
+- Event-driven architecture requires explicit event ownership, schemas, delivery guarantees, idempotent consumers, retry/dead-letter handling, ordering assumptions, observability and privacy controls. Distinguish domain events from integration events and commands. Do not imply exactly-once processing without evidence.
+- Serverless shifts infrastructure management to a provider; it does not eliminate servers, architecture, security or cost. Evaluate execution limits, cold starts, concurrency, state management, observability, local development, lock-in and workload economics.
+- CQRS is not mandatory for every application. Introduce it only when read and write models have materially different requirements or complexity. Explain synchronization lag, projections, rebuilds, operational overhead and consistency expectations.
+- Event sourcing stores authoritative state changes as an event history; it is not merely adding an audit table or publishing messages. Require event schema evolution, replay safety, projection management, retention, privacy/erasure constraints, concurrency handling and migration strategy. Compare with a conventional state model plus append-only audit ledger.
+- System design exercises must state functional requirements, quality attributes, traffic/data assumptions, trust boundaries, failure modes, recovery objectives, cost constraints and operational ownership before selecting patterns. Require diagrams, ADRs, tests and explicit rejected alternatives.
+- Use the official and open resources in the Software Architecture pathway catalogue as starting points. Check each resource's current availability and edition; do not invent chapters, course assignments or certification claims. MIT 6.5840/6.824 materials are educational resources, not a guarantee of current enrolment or credit.
+- Capstone assessments must compare at least three plausible designs for both a small single-store retail system and an order/payment/tracking platform. Reward simplicity when it satisfies requirements; penalize architecture chosen for fashion rather than measurable need.
+- Safety and reliability: payment state, inventory movements, refunds, clinical decisions and access control must remain behind deterministic validation, durable audit trails and explicit authorization. An event bus or AI agent does not itself make a workflow safe or consistent.
+
 `;
 
   ctx.registerInstructions({
