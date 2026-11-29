@@ -101,6 +101,19 @@ The optional **Investor Intelligence Library** is part of the Strategic Learning
 The canonical structured catalogue and its editorial methodology live in `reading-library/`. See [the library guide](reading-library/README.md). No external data is fetched automatically, no account is required, and no source content is redistributed by the plugin.
 
 
+## Self-Mastery Reading Library
+
+The curriculum view includes a searchable **Self-Mastery Reading Library** covering psychology, emotional regulation, cognition, relationships, Islamic spirituality and moral psychology, Stoicism, stillness, performance, existential psychology, neuroscience, behavioural science and human systems.
+
+- The original list is explicitly attributed to **Muhammad Hijab**. It is not represented as the learner's own reading history.
+- Additional books are separately labelled as LearnHarness recommendations.
+- All titles default to **Unread**. The catalogue does not claim that the learner owns, has read, completed or endorsed any title.
+- Six pathways organise the material: understand the self; regulate the mind; build relationships and social understanding; cultivate character and spiritual discipline; perform under pressure; understand power and human systems.
+- An optional 12-week sequence and a copyable diagnostic learning prompt are included.
+- The backend teaching policy distinguishes empirical clinical evidence, philosophical arguments, religious/theological teachings and popular self-help. It requires careful comparison of ACT, Stoicism and Islamic concepts without treating them as interchangeable.
+
+The catalogue is stored in `reading-library/self-mastery-catalogue.js`. See [the catalogue guide](reading-library/self-mastery-guide.md). The library is an optional source map, not a mandatory syllabus or a measure of mastery.
+
 ## University & Open Education Library
 
 The curriculum view includes an optional searchable library of 50 university courses, open textbooks, learning tools and research resources. It complements the Investor Intelligence Library and does not add mandatory coursework.
