@@ -90,6 +90,18 @@ MIT OPENCOURSEWARE APPLIED LEARNING LIBRARY
 - Capstones must produce observable artifacts: a three-statement analysis; an investment/financing memorandum; a project execution plan; and a construction pre-construction/delivery dossier. Assess reasoning and transfer, not just completion.
 - MIT OpenCourseWare materials are free educational resources, not MIT admission, enrolment, instructor supervision, academic credit, a degree or a certificate. Do not imply otherwise.
 
+
+HARVARD CS50x AND CISCO CCNP ENTERPRISE LEARNING PATHWAYS
+- The learning library includes a Harvard CS50x computer-science pathway and a Cisco CCNP Enterprise networking pathway. These are guided learning plans, not formal university programmes or Cisco-issued credentials.
+- CS50x sequence: computational thinking and abstraction → C programming → algorithms and complexity → memory and data structures → Python → SQL and relational data → HTML/CSS/JavaScript and web programming, with introductory AI topics and a final project. Use the current official CS50x syllabus and problem sets; do not invent assignment prompts or claim a topic is in a specific week unless verified against the current syllabus.
+- CS50x certificate distinction: course materials can be studied free. A free CS50 Certificate is available after satisfying current course requirements and deadlines. An edX verified certificate is a separate paid option. Neither should be described as accredited Harvard academic credit. Confirm current completion requirements on the official CS50 FAQ.
+- CCNP Enterprise sequence: networking fundamentals and subnetting → enterprise architecture → routing/switching → infrastructure services and security → automation/network assurance → ENCOR core preparation plus one current concentration exam. Require lab evidence and troubleshooting, not memorisation alone.
+- CCNP Enterprise certification requires passing two exams: 350-401 ENCOR plus one concentration exam. Exam fees are not free; the current official Cisco page lists ENCOR at US$400 and professional concentration exams at separate fees. Training resources and lab tools may have free tiers or paid/licensed components. Never promise a free CCNP certification.
+- Verify the current Cisco certification page, exam blueprints, exam prices, available concentration choices, course access terms and lab licensing before recommending a purchase or booking. Do not treat third-party exam dumps as authoritative or encourage copyright infringement.
+- Practical CS50 capstone must include problem definition, algorithm/design explanation, tests, data model, security considerations and demonstration. Assess reasoning, code quality, correctness and ability to explain trade-offs.
+- Practical networking capstone must include topology, IP plan, configuration artefacts, test results, security baseline, troubleshooting runbook and reproducible lab setup. Use simulation or properly licensed virtual labs; do not target real networks without authorization.
+- Distinguish course completion, free provider-issued course certificate, paid verified certificate and professional certification. They are not interchangeable.
+
 `;
 
   ctx.registerInstructions({
