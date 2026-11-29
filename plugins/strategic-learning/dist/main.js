@@ -28,9 +28,9 @@ function el(tag, className, text) {
 
 function mitOcwLibraryView() {
   const section=el("section","sl-investor-library sl-mit-library"); section.id="mit-ocw-learning-library";
-  section.append(el("p","sl-eyebrow","FREE OPEN COURSE MATERIALS · MIT"),el("h2","sl-library-title","MIT OpenCourseWare Learning Library"),el("p","sl-library-lede","Four applied pathways built around MIT OpenCourseWare resources. OCW materials are free to access; this is not MIT admission, enrolment, credit, a degree or a certificate."));
+  section.append(el("p","sl-eyebrow","FREE OPEN LEARNING RESOURCES · HARVARD · MIT · CISCO"),el("h2","sl-library-title","Open Learning Pathways Library"),el("p","sl-library-lede","Six structured pathways combining free university course materials, official certification roadmaps and practical learning resources. Resource access does not imply university enrolment or a professional certification."));
   const summary=el("div","sl-library-summary");
-  [["4","learning pathways"],["6","stages per pathway"],["4","applied capstone projects"]].forEach(([n,label])=>{const stat=el("div","sl-stat");stat.append(el("strong","",n),el("span","",label));summary.append(stat);}); section.append(summary);
+  [["6","learning pathways"],["6","stages per pathway"],["6","applied capstone projects"]].forEach(([n,label])=>{const stat=el("div","sl-stat");stat.append(el("strong","",n),el("span","",label));summary.append(stat);}); section.append(summary);
   const grid=el("div","sl-library-grid");
   MIT_OCW_PATHWAYS.forEach(pathway=>{
     const card=el("article","sl-source-card sl-mit-card"); card.append(el("h3","sl-source-name",pathway.name),el("p","sl-source-notes",pathway.subtitle),el("p","sl-mit-goal",pathway.goal));
@@ -38,11 +38,11 @@ function mitOcwLibraryView() {
     card.append(stages,el("p","sl-mit-skills","Competencies: "+pathway.skills.join(" · ")));
     const project=el("div","sl-mit-project");project.append(el("strong","","Applied capstone"),el("p","",pathway.project));card.append(project);
     const links=el("div","sl-mit-resources");pathway.resources.forEach(resource=>{const item=el("div","sl-mit-resource");const a=el("a","sl-engine-link",resource.label);a.href=resource.url;a.target="_blank";a.rel="noopener noreferrer";item.append(a,el("p","sl-source-notes",resource.note));links.append(item);});card.append(links);
-    const promptText="Act as my MIT OpenCourseWare tutor for "+pathway.name+". Goal: "+pathway.goal+" Diagnose my prerequisites one question at a time. Build a staged plan using these six stages: "+pathway.stages.join("; ")+". Use the linked MIT OCW course materials as source material; never invent lecture references, assignments or course content. Teach concepts, work through examples, assign retrieval practice, and assess transfer. Capstone: "+pathway.project+" Require calculations and assumptions where relevant, distinguish facts from estimates, and correct errors explicitly. Do not claim MIT enrolment, credit or certification.";
+    const promptText="Act as my structured learning tutor for "+pathway.name+". Goal: "+pathway.goal+" Diagnose my prerequisites one question at a time. Build a staged plan using these six stages: "+pathway.stages.join("; ")+". Use the linked official course and certification resources as source material; never invent lecture references, exam objectives, assignments or course content. Teach concepts, work through examples, assign retrieval practice, and assess transfer. Capstone: "+pathway.project+" Require calculations and assumptions where relevant, distinguish facts from estimates, and correct errors explicitly. Do not claim university enrolment, academic credit, or professional certification.";
     const prompt=el("p","sl-library-prompt",promptText);const copy=el("button","sl-copy","Copy "+pathway.name+" study prompt");copy.type="button";copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(promptText);copy.textContent="Copied";}catch{copy.textContent="Select and copy the prompt";}});
     card.append(prompt,copy);grid.append(card);
   });
-  section.append(grid,el("p","sl-library-disclaimer","Course availability and materials vary by course. Some OCW courses are older and may have incomplete materials. MIT OpenCourseWare provides open educational resources, not formal admission, instructor feedback, academic credit, a degree or a certificate. Verify the syllabus, lectures, assignments and solutions on each course page."));
+  section.append(grid,el("p","sl-library-disclaimer","Course availability and materials vary by course. Some OCW courses are older and may have incomplete materials. These resources do not themselves grant university admission, academic credit or professional certification. Verify course syllabi, assignment requirements, current exam objectives, prices and licensing on the official provider pages."));
   return section;
 }
 
