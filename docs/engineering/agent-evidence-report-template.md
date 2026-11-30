@@ -51,3 +51,7 @@ Separate unit, integration, E2E web, Electron desktop, plugin build, sandbox/too
 - Release approval:
 
 A report is not approval. A passing check proves only the assertions executed.
+
+
+## Base-branch refresh rule
+When the target branch advances, record the exact new base commit and re-run the trusted-policy, diff-hygiene, and project verification workflows before merging. A previously passing check against an older base does not validate the updated merge candidate.
