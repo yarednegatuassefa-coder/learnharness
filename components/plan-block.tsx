@@ -147,9 +147,11 @@ function probeMeasure(el: SVGTextElement, box: HTMLDivElement): LabelMeasure {
 			if (w === undefined) {
 				el.textContent = text;
 				w = el.getComputedTextLength();
-				// Monospace fonts can fall back to platform CJK glyphs; reserve
-				// width for Hangul fallback metrics to prevent label overflow.
+				// SVG text metrics can under-report complex-script shaping in a hidden
+				// probe (notably Arabic on macOS Chromium). Reserve a conservative
+				// width margin so the visible SVG label stays inside its node.
 				if (HANGUL.test(text)) w *= 1.15;
+				if (/\p{Script=Arabic}/u.test(text)) w *= 1.3;
 				widths.set(text, w);
 			}
 			return w;
