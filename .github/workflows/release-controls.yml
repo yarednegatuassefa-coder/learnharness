@@ -1,0 +1,36 @@
+name: Release Controls CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, "chore/release-controls-ci"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: learnharness-release-controls-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Prepare plugin SDKs and install plugin dependencies
+        run: npm run plugins:setup
+      - name: Unit and integration tests
+        run: npm test
+      - name: Type check
+        run: npm run typecheck
+      - name: Lint
+        run: npm run lint
+      - name: Production build
+        run: npm run build
