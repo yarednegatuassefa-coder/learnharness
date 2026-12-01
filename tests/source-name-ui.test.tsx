@@ -24,9 +24,9 @@ it("one Escape cancels inline source/folder editing without closing the overlay 
 	const onWindow = (event: KeyboardEvent) => { if (!event.defaultPrevented) windowEscapes++; };
 	window.addEventListener("keydown", onWindow);
 	try {
-		await act(async () => { root.render(<html><head /><body><InteractionLayersProvider><ServerEventsProvider connect={() => ({ close() {}, onOpen() {}, onEvent() {} })}>
-			<ChainTableOverlay open nodes={[]} chains={[]} sessions={{}} fileSources={{}} onClose={() => { closed++; }} />
-		</ServerEventsProvider></InteractionLayersProvider></body></html>); });
+			await act(async () => { root.render(<InteractionLayersProvider><ServerEventsProvider connect={() => ({ close() {}, onOpen() {}, onEvent() {} })}>
+				<ChainTableOverlay open nodes={[]} chains={[]} sessions={{}} fileSources={{}} onClose={() => { closed++; }} />
+			</ServerEventsProvider></InteractionLayersProvider>); });
 		for (const raw of ["null", "3", '"text"', "{"]) {
 			const drop = new dom.window.Event("drop", { bubbles: true, cancelable: true });
 			Object.defineProperty(drop, "dataTransfer", { value: { getData: () => raw } });

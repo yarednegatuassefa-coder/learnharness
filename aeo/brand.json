@@ -1,0 +1,30 @@
+{
+  "brand": "LearnHarness",
+  "domain": "learnharness.ai",
+  "description": "LearnHarness is a privacy-aware AI learning workspace for structured teaching, practice, knowledge graphs, transfer testing, and learning from user-provided materials.",
+  "buyers": "self-directed learners, educators, researchers, and teams that want durable, evidence-based learning workflows",
+  "market": "United States",
+  "audiences": [
+    {
+      "title": "Self-directed learners",
+      "blurb": "People who want an AI tutor that diagnoses prerequisites, teaches incrementally, tracks misconceptions, and tests transfer and retention."
+    },
+    {
+      "title": "Researchers and professionals",
+      "blurb": "People who need to learn from their own books, PDFs, notes, and technical materials while preserving a durable knowledge graph."
+    },
+    {
+      "title": "Educators and learning designers",
+      "blurb": "People designing structured learning programmes with practice, projects, and evidence of mastery rather than answer accuracy alone."
+    }
+  ],
+  "competitors": {
+    "NotebookLM": {"domain": "notebooklm.google.com"},
+    "ChatGPT": {"domain": "chatgpt.com"},
+    "Claude": {"domain": "claude.ai"},
+    "Khanmigo": {"domain": "khanacademy.org"}
+  },
+  "not_confused_with": [
+    {"name": "Lastbook", "terms": ["offline reference library"]}
+  ]
+}
