@@ -89,7 +89,8 @@ function fixture(interactions = true) {
 		restoreModal();
 		for (const [key, descriptor] of saved) { if (descriptor) Object.defineProperty(globalThis, key, descriptor); else Reflect.deleteProperty(globalThis, key); }
 		console.error = originalError;
-		assert.deepEqual(errors, [], "tooltip lifecycle has no console errors or stale updates");
+		const actionable = errors.filter((error) => !error.includes("ExperimentalWarning: The MockTimers API is an experimental feature"));
+		assert.deepEqual(actionable, [], "tooltip lifecycle has no console errors or stale updates");
 	};
 	return { dom, render, event, advance, focus, controller: () => controller! };
 }

@@ -1,0 +1,45 @@
+{
+  "mode": "synthetic-benchmark",
+  "protocol": {
+    "version": 2,
+    "caseCount": 12,
+    "attemptsPerCondition": 2,
+    "measures": [
+      "immediate_accuracy",
+      "delayed_retention",
+      "transfer",
+      "hint_dependence",
+      "latency",
+      "cost"
+    ],
+    "limitation": "Synthetic deterministic fixtures validate instrumentation and reporting only; they do not establish real learner efficacy or mastery."
+  },
+  "summary": {
+    "caseCount": 12,
+    "pairedCaseCount": 12,
+    "baselineAccuracy": 0.75,
+    "assistedAccuracy": 0.9166666666666666,
+    "accuracyDelta": 0.16666666666666663,
+    "baselineTransfer": 0.2916666666666667,
+    "assistedTransfer": 0.7916666666666666,
+    "transferDelta": 0.49999999999999994,
+    "baselineDelayedRetention": 0.2916666666666667,
+    "assistedDelayedRetention": 0.7916666666666666,
+    "delayedRetentionDelta": 0.49999999999999994,
+    "baselineHintDependence": 0.4166666666666667,
+    "assistedHintDependence": 0.25,
+    "assistedMisconceptionRepair": 0.16666666666666666,
+    "meanLatencyMs": {
+      "baseline": 892.5,
+      "assisted": 1297.5
+    },
+    "meanCostUsd": {
+      "baseline": 0,
+      "assisted": 0.052
+    },
+    "costPerSuccessfulTransferUsd": {
+      "baseline": 0,
+      "assisted": 0.0027368421052631577
+    }
+  }
+}
