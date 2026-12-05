@@ -39,3 +39,9 @@ These skills do not override this repository's domain, security, privacy, access
 - Convert repeated, corrected workflows into narrow skills. Keep synthetic evaluation fixtures labelled and separate from real outcomes. Do not claim evaluation success until the cases are actually run and independently reviewed.
 - Use isolated branches/worktrees for independent parallel tasks. No agent may bypass this repository's privacy, financial, clinical, learning-integrity, workspace-isolation, release or human-approval boundaries.
 - Record decisions, verification evidence, unresolved gaps and next actions in the repository's existing durable project records.
+
+
+## Experimental workflow skill
+- Use skills/learning-mastery-assessment/SKILL.md when its trigger conditions match. This skill is experimental and adds no tool permission.
+- Its synthetic evaluation baseline is in evals/skills/learning-mastery-assessment; cases 006–010 are held out and not yet executed.
+- Existing domain policy, human approvals and release gates take precedence.
