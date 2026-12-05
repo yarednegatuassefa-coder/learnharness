@@ -1,4 +1,5 @@
 import { INVESTOR_SOURCES } from "../reading-library/catalogue.js";
+import { MIT_OCW_PATHWAYS } from "../reading-library/mit-ocw-catalogue.js";
 import { OPEN_EDUCATION_SOURCES, OPEN_EDUCATION_PATHWAYS, OPEN_EDUCATION_SEQUENCE } from "../reading-library/open-education-catalogue.js";
 import { SELF_MASTERY_BOOKS, SELF_MASTERY_PATHWAYS, SELF_MASTERY_STUDY_SEQUENCE, SELF_MASTERY_PRIORITY_SEQUENCE } from "../reading-library/self-mastery-catalogue.js";
 
@@ -130,6 +131,27 @@ function investorLibraryView() {
   const copy=el("button","sl-copy","Copy investor research starter prompt");copy.type="button";
   copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(prompt.textContent);copy.textContent="Copied";}catch{copy.textContent="Select and copy the prompt";}});
   section.append(prompt,copy);
+  return section;
+}
+
+
+function mitOcwLibraryView() {
+  const section=el("section","sl-investor-library sl-mit-library"); section.id="mit-ocw-learning-library";
+  section.append(el("p","sl-eyebrow","OPEN LEARNING RESOURCES · MIT · HARVARD · CISCO · SOFTWARE ARCHITECTURE"),el("h2","sl-library-title","Open Learning Pathways Library"),el("p","sl-library-lede","Seven structured pathways combining university course materials, official certification roadmaps and practical system-design resources. Resource access does not imply university enrolment or a professional certification."));
+  const summary=el("div","sl-library-summary");
+  [["7","learning pathways"],["6","stages per pathway"],["7","applied capstone projects"]].forEach(([n,label])=>{const stat=el("div","sl-stat");stat.append(el("strong","",n),el("span","",label));summary.append(stat);}); section.append(summary);
+  const grid=el("div","sl-library-grid");
+  MIT_OCW_PATHWAYS.forEach(pathway=>{
+    const card=el("article","sl-source-card sl-mit-card"); card.append(el("h3","sl-source-name",pathway.name),el("p","sl-source-notes",pathway.subtitle),el("p","sl-mit-goal",pathway.goal));
+    const stages=el("details","sl-mit-details");stages.append(el("summary","","Open six-stage curriculum"));const list=el("ol","sl-stages");pathway.stages.forEach(stage=>list.append(el("li","",stage)));stages.append(list);
+    card.append(stages,el("p","sl-mit-skills","Competencies: "+pathway.skills.join(" · ")));
+    const project=el("div","sl-mit-project");project.append(el("strong","","Applied capstone"),el("p","",pathway.project));card.append(project);
+    const links=el("div","sl-mit-resources");pathway.resources.forEach(resource=>{const item=el("div","sl-mit-resource");const a=el("a","sl-engine-link",resource.label);a.href=resource.url;a.target="_blank";a.rel="noopener noreferrer";item.append(a,el("p","sl-source-notes",resource.note));links.append(item);});card.append(links);
+    const promptText="Act as my structured learning tutor for "+pathway.name+". Goal: "+pathway.goal+" Diagnose my prerequisites one question at a time. Build a staged plan using these six stages: "+pathway.stages.join("; ")+". Use the linked official course and certification resources as source material; never invent lecture references, exam objectives, assignments or course content. Teach concepts, work through examples, assign retrieval practice, and assess transfer. Capstone: "+pathway.project+" Require calculations and assumptions where relevant, distinguish facts from estimates, and correct errors explicitly. Do not claim university enrolment, academic credit, or professional certification.";
+    const prompt=el("p","sl-library-prompt",promptText);const copy=el("button","sl-copy","Copy "+pathway.name+" study prompt");copy.type="button";copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(promptText);copy.textContent="Copied";}catch{copy.textContent="Select and copy the prompt";}});
+    card.append(prompt,copy);grid.append(card);
+  });
+  section.append(grid,el("p","sl-library-disclaimer","Course availability and materials vary by course. Some OCW courses are older and may have incomplete materials. These resources do not themselves grant university admission, academic credit or professional certification. Verify course syllabi, assignment requirements, current exam objectives, prices and licensing on the official provider pages."));
   return section;
 }
 
@@ -352,7 +374,7 @@ export function activate(ctx) {
       const homebrewNote=el("p","sl-publish-note","Homebrewery is linked as an independent specialist tool. LearnHarness does not install, embed, host, sync with or automatically publish to it. Open it separately when a D&D / fantasy page layout is appropriate.");
       router.append(homebrewNote);
       publish.append(router);
-      root.append(intro,search,list,cross,reference,publish,investorLibraryView(),openEducationLibraryView(),selfMasteryLibraryView());
+      root.append(intro,search,list,cross,reference,publish,investorLibraryView(),openEducationLibraryView(),mitOcwLibraryView(),selfMasteryLibraryView());
       container.append(root);
       render();
       return () => { root.remove(); };

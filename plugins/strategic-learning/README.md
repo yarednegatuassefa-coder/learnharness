@@ -101,6 +101,32 @@ The optional **Investor Intelligence Library** is part of the Strategic Learning
 The canonical structured catalogue and its editorial methodology live in `reading-library/`. See [the library guide](reading-library/README.md). No external data is fetched automatically, no account is required, and no source content is redistributed by the plugin.
 
 
+
+
+
+
+## Open Learning Pathways Library
+
+The optional **Open Learning Pathways Library** adds seven applied learning pathways to the Strategic Learning Programme:
+
+1. **Accounting · MIT OCW** — financial statements, cash flow, managerial accounting and earnings quality.
+2. **Finance · MIT OCW** — time value of money, risk and return, valuation, corporate finance and capital budgeting.
+3. **Project Management · MIT OCW** — scope, work breakdown structures, scheduling, budgeting, risk, controls and handover.
+4. **Construction Management · MIT OCW** — design coordination, estimating, procurement, contracts, site operations, quality, safety and commissioning.
+5. **Computer Science · Harvard CS50x** — computational thinking, C, algorithms, memory, data structures, Python, SQL, web programming, introductory AI and a final project.
+6. **Enterprise Networking · Cisco CCNP Enterprise** — networking foundations, enterprise architecture, routing/switching, security, automation, lab practice and exam preparation.
+7. **Software Architecture and System Design** — ten architecture concepts, trade-off analysis, distributed systems, data patterns and practical design decisions.
+
+Each pathway includes six progressive stages, curated resources, competency targets, a practical capstone and a copyable tutor prompt. The Software Architecture pathway includes the ten concepts and five bonus reference collections from the submitted resource list. The four MIT pathways connect to the existing Economics and Wealth, Business and Entrepreneurship, and Supply Chain and Logistics curriculum.
+
+### Cost and credential distinctions
+
+- MIT OpenCourseWare and Harvard CS50x course materials are free to study. CS50x offers a free CS50 Certificate when current course requirements are met. The edX verified certificate is a separate paid option; neither represents Harvard academic credit.
+- Cisco learning materials and some lab options are free, but CCNP Enterprise certification is **not free**. It requires 350-401 ENCOR plus one concentration exam. Cisco currently lists ENCOR at US$400 and concentration exams at separate prices. Verify current exam options, prices and licensing on Cisco's official pages before purchasing.
+- Course editions and resources vary. Check each official provider page for the syllabus, materials, assignments, exam objectives and current terms.
+
+The structured pathway catalogue is in `reading-library/mit-ocw-catalogue.js` (filename retained for compatibility). Backend guidance requires source verification, practical evidence, safe lab use and accurate credential claims. The library is an optional learning aid, not formal university enrolment, academic credit or professional certification.
+
 ## Self-Mastery Reading Library
 
 The curriculum view includes a searchable **Self-Mastery Reading Library** covering psychology, emotional regulation, cognition, relationships, Islamic spirituality and moral psychology, Stoicism, stillness, performance, existential psychology, neuroscience, behavioural science and human systems.
@@ -114,14 +140,10 @@ The curriculum view includes a searchable **Self-Mastery Reading Library** cover
 
 The catalogue is stored in `reading-library/self-mastery-catalogue.js`. See [the catalogue guide](reading-library/self-mastery-guide.md). The library is an optional source map, not a mandatory syllabus or a measure of mastery.
 
-## University & Open Education Library
 
-The curriculum view includes an optional searchable library of 50 university courses, open textbooks, learning tools and research resources. It complements the Investor Intelligence Library and does not add mandatory coursework.
+### Software Architecture pathway — how to study it
 
-- Filter by subject, source tier and learning priority.
-- Follow six optional pathways or the 12-week study cycle.
-- Check the per-resource access label: open materials, audit access, freemium and paid offerings are not interchangeable.
-- Verify current access, certificate fees and licences directly with providers.
-- Use primary research and peer-reviewed sources for consequential claims; media and preprints are discovery layers.
+The pathway covers monolith, modular monolith, microservices, event-driven, serverless, layered, hexagonal, Clean Architecture, CQRS and event sourcing. These are not ten competing choices at the same level: some describe deployment/application structure, some define dependency boundaries, and others describe integration or data-management patterns. Learn the requirements and trade-offs before selecting a pattern.
 
-Structured source data: `reading-library/open-education-catalogue.js`.
+The curated references include the System Design Primer, Azure Architecture Center, AWS Builders’ Library, Martin Fowler's architecture essays and MIT's distributed-systems course materials, alongside the original pattern references. Use them as source maps; verify current editions and provider terms. The pathway's capstone compares architecture options for a small retail management platform and an ordering/payment/tracking platform. A modular monolith is a valid default when it satisfies the requirements; microservices, CQRS, event sourcing and serverless are introduced only when their benefits justify their operational and consistency costs.
+
