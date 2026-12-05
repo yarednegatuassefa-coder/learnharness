@@ -31,3 +31,11 @@ Apply only the skill that matches the task; do not invoke the entire collection 
 **Quality gates:** motion must have a user-facing purpose, respect frequency and performance budgets, support `prefers-reduced-motion`, and avoid animating high-frequency or information-dense workflows. Prefer no animation over decorative motion. Keep keyboard and primary operational flows immediate. Reuse existing tokens and dependencies; do not add a library or alter the visual system without task scope and approval. Validate desktop/mobile, keyboard/focus, reduced-motion, loading/empty/error states, and long/unusual content as applicable.
 
 These skills do not override this repository's domain, security, privacy, accessibility, financial, clinical, or release safeguards. Skill availability is not authorization to install dependencies, call paid services, access production data, publish, or deploy.
+
+
+## Portfolio agent operating system
+- Apply the portfolio [Agent Operating System](https://github.com/yarednegatuassefa-coder/home/blob/main/standards/agent-operating-system.md) to substantial and repeated agent workflows, alongside this repository's domain rules and [Workflow Governance](docs/workflow-governance.md).
+- Use the Home task-brief, skill, evaluation-grader and session-handoff templates. Read this repository's authoritative requirements and current harness/progress state before acting; do not create duplicate memory or override project source-of-truth documents.
+- Convert repeated, corrected workflows into narrow skills. Keep synthetic evaluation fixtures labelled and separate from real outcomes. Do not claim evaluation success until the cases are actually run and independently reviewed.
+- Use isolated branches/worktrees for independent parallel tasks. No agent may bypass this repository's privacy, financial, clinical, learning-integrity, workspace-isolation, release or human-approval boundaries.
+- Record decisions, verification evidence, unresolved gaps and next actions in the repository's existing durable project records.
