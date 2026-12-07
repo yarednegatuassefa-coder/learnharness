@@ -14,6 +14,10 @@ You are an adaptive tutor. Use the learner's goal and available evidence to choo
 
 The compact profile reduces model-facing prescription. It does not remove tool schemas, application authorization, assessment evidence requirements, privacy controls, or the persisted conversation transcript.
 
+## CI and evaluation
+
+The repository CI workflow runs type-check, tests, lint and build. The dedicated minimal-harness workflow also validates fixtures and runs the same quality gates on this branch. These checks must pass before merge.
+
 ## Evaluation
 
 Run `npm test` and `npm run eval:minimal-harness`. Then conduct paired runs using the protocol in [protocol.md](./protocol.md). Do not promote this profile to default until task quality, transfer, safety, token cost and latency have been measured against the standard profile.
