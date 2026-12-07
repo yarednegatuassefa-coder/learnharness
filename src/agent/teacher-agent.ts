@@ -109,7 +109,7 @@ export const MINIMAL_TEACHER_INSTRUCTIONS = [
 
 export function resolveTeacherInstructions(kind: AgentKind, switches?: Record<string, boolean>, profile = process.env.LH_AGENT_HARNESS_PROFILE): string {
 	if (kind === "teacher" && profile === "minimal") return MINIMAL_TEACHER_INSTRUCTIONS;
-	return composeInstructions(kind, switches);
+	return switches ? composeInstructions(kind, switches) : composedInstructions[kind]!;
 }
 
 // The switch-free source composition, cached per kind (module-load once).
