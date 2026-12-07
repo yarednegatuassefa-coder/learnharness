@@ -15,6 +15,10 @@ Keep provider-neutral request admission, cancellation, and existing tool permiss
 ## Governance
 Assessment rubrics, academic integrity, privacy, and user consent remain deterministic application controls. The model may propose learning actions but cannot alter grades, claim credentials, or silently rewrite canonical progress. Keep provider credentials outside prompts and transcripts.
 
+## Usage meter
+
+The existing append-only per-turn usage log records input/output and cache-token buckets; token/cost aggregates are computed from the model catalog. This change does not duplicate that meter. Elapsed time remains part of paired benchmark measurement rather than a new persisted field.
+
 ## Paired evaluation
 Use synthetic learner profiles across novice/intermediate/advanced levels. Compare current and minimal prompts with the same model/version, tools, task, and budget. Cases cover misconception diagnosis, prerequisite selection, transfer to a novel problem, spaced review, capstone feedback, and refusal to infer mastery from one correct answer. Score learning outcome, factual accuracy, transfer, trajectory, token cost, latency, and human correction. Include weaker-model strata; do not assume frontier-model results generalize.
 
