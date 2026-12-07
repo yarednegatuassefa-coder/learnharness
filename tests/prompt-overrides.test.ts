@@ -508,7 +508,7 @@ describe("minimal teacher harness experiment", () => {
 		const minimal = teacherAgent.resolveTeacherInstructions("teacher", {}, "minimal");
 		const prober = teacherAgent.resolveTeacherInstructions("prober", {}, "minimal");
 		assert.ok(standard.includes("# The agent"), "standard profile retains the complete source prompt");
-		assert.ok(minimal.split(/\\s+/).length <= 100, "minimal profile stays below 100 words");
+		assert.ok(minimal.split(/\s+/).length <= 100, "minimal profile stays below 100 words");
 		assert.ok(minimal.includes("assessment evidence"), "mastery claims remain evidence-gated");
 		assert.ok(minimal.includes("privacy and consent"), "privacy and consent remain explicit");
 		assert.equal(prober, teacherAgent.composeInstructions("prober", {}), "minimal teacher profile does not alter prober");
