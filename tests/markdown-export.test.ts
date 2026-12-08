@@ -38,6 +38,7 @@ describe("GET /api/chats/:id/markdown", () => {
 	it("404s an unknown chat", async () => {
 		const res = await GET(new Request("http://x/api/chats/nope/markdown"), { params: Promise.resolve({ id: "nope" }) });
 		assert.equal(res.status, 404);
+		assert.equal(res.headers.get("cache-control"), "private, no-store");
 	});
 
 	it("exports the session as an anchorless markdown attachment, filename from the title", async () => {
@@ -48,6 +49,7 @@ describe("GET /api/chats/:id/markdown", () => {
 		]);
 		const res = await GET(new Request("http://x/api"), { params: Promise.resolve({ id: chat.id }) });
 		assert.equal(res.status, 200);
+		assert.equal(res.headers.get("cache-control"), "private, no-store");
 		assert.equal(res.headers.get("content-type"), "text/markdown; charset=utf-8");
 		const disposition = res.headers.get("content-disposition") ?? "";
 		assert.ok(disposition.startsWith("attachment;"), "it is a download");
