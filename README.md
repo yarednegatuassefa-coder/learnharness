@@ -72,6 +72,10 @@ This repository also maintains a [Universal Project Operating Standard](docs/pro
 
 LearnHarness follows the portfolio [Workflow Quality and Evaluation Standard](https://github.com/yarednegatuassefa-coder/home/blob/main/standards/workflow-quality.md). See the [LearnHarness workflow governance plan](docs/workflow-governance.md), [portfolio-wide project operating standard](docs/project-operating-standard.md), and reusable [workflow specification](https://github.com/yarednegatuassefa-coder/home/blob/main/templates/workflow-spec.md) and [evaluation case](https://github.com/yarednegatuassefa-coder/home/blob/main/templates/evaluation-case.md) templates.
 
+## Claude learning and certification path
+
+See the [Claude learning and certification path](docs/claude-learning-path.md) for official Academy courses, practical competency evidence, and rules for verifying credential eligibility. This is a learning roadmap, not a claim that a professional credential is currently available or free.
+
 ## Development and support
 
 ```bash
