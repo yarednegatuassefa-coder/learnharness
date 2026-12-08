@@ -16,6 +16,10 @@ Use Anthropic's free learning material to build demonstrable capability in AI fl
 - Social posts may be incomplete, outdated, or mix course badges with professional certifications. Record the date checked and link to the official page.
 - Do not assume that every credential listed in a social post exists, is publicly available, free, or open to independent candidates.
 
+## Access and cost notes
+
+Claude Academy publishes free course material, but some hands-on exercises have separate prerequisites. The Cowork course requires a paid Claude plan for the relevant hands-on features; API exercises may require an API key and funded API account; cloud deployment courses require the relevant AWS or Google Cloud access. Check each course's current prerequisites before incurring costs.
+
 ## Learning sequence
 
 ### Stage 1 — AI fluency and practical use
@@ -48,7 +52,7 @@ Use Anthropic's free learning material to build demonstrable capability in AI fl
 
 1. Revisit [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) with focus on production patterns.
 2. Study [Claude with Amazon Bedrock](https://academy.claude.com/courses/claude-with-amazon-bedrock) when that deployment target is relevant.
-3. Study [Claude on Google Cloud](https://academy.claude.com/courses/claude-on-google-cloud) when that deployment target is relevant.
+3. Study [Claude on Google Cloud](https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai) when that deployment target is relevant.
 4. Review MCP, evaluation, security, observability, context management, cost controls, and human approval boundaries.
 
 **Evidence:** Produce an architecture decision record, threat model, cost model, failure-mode analysis, evaluation report, rollback plan, and operational runbook for a production-like system.
