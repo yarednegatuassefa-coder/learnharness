@@ -208,6 +208,10 @@ Use the existing Measure → Plan → Teach → Practice cycle:
 
 Completion is based on demonstrated explanation, safe implementation, and transfer to the independent capstone—not watching the course or copying generated code.
 
+## Benchmarking and harness selection
+
+Use the portfolio [Agent Harness Evaluation Standard](https://github.com/yarednegatuassefa-coder/project-node-dashboard/blob/main/docs/harness-evaluation-standard.md) when comparing harness configurations. Treat public leaderboard results as external reference data; local task completion, safety, regressions, and cost must be measured on a fixed task set. Do not let the harness under test modify its evaluator or omit failed attempts.
+
 ## Suggested resources
 
 - [DeepLearning.AI Agent Harness Engineering course](https://www.deeplearning.ai/courses/agent-harness-engineering/)
