@@ -17,7 +17,8 @@
 	"main": "electron/main.cjs",
 	"scripts": {
 		"dev": "npm run plugins:build-core && npm run plugins:build-authoring && next dev -H localhost",
-		"build": "npm run plugins:build-core && npm run plugins:build-authoring && next build",
+		"build": "npm run eval:minimal-harness && npm run plugins:build-core && npm run plugins:build-authoring && next build",
+		"eval:minimal-harness": "node evals/minimal-agent-harness/validate.mjs",
 		"start": "next start -H localhost",
 		"test": "NODE_ENV=test tsx --test tests/*.test.ts tests/*.test.tsx",
 		"evaluate:pilot": "tsx scripts/evaluate-learning-pilot.ts",
