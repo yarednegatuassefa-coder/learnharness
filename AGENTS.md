@@ -45,3 +45,6 @@ These skills do not override this repository's domain, security, privacy, access
 - Use skills/learning-mastery-assessment/SKILL.md when its trigger conditions match. This skill is experimental and adds no tool permission.
 - Its synthetic evaluation baseline is in evals/skills/learning-mastery-assessment; cases 006–010 are held out and not yet executed.
 - Existing domain policy, human approvals and release gates take precedence.
+
+## Portfolio research and recursive improvement
+Follow the shared [Portfolio Research and Recursive Improvement Engineering Standard](https://github.com/yarednegatuassefa-coder/home/blob/main/standards/recursive-research-engineering.md) and use the [research experiment record](https://github.com/yarednegatuassefa-coder/home/blob/main/templates/research-experiment.md) when changing the learning/evaluation system. Treat the current learner bottleneck as an empirical question: diagnose prerequisite gaps, test alternative explanations and interventions, and measure delayed transfer and demonstrated competence rather than completion or self-reported confidence alone. Keep assessment rubrics and held-out cases immutable during tuning; use synthetic evaluation fixtures distinctly from real learner outcomes. Preserve learner privacy, evidence-based progress and human review.
